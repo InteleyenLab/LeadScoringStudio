@@ -1,6 +1,6 @@
 # LeadScoringStudio
 
-Motor Java para priorizar oportunidades comerciales con reglas explícitas.
+Motor Rust para priorizar oportunidades comerciales con reglas explícitas y memoria segura.
 
 ## Problema
 
@@ -8,19 +8,20 @@ Ventas necesita decidir qué leads atender primero sin depender de intuiciones i
 
 ## Implementación
 
-- `LeadScore`: modelo de score y prioridad.
-- Reglas visibles para ajuste, interacción, presupuesto y urgencia.
-- Siguiente acción sugerida para cada banda.
-- `index.html`: demo visual del flujo.
+- `src/main.rs`: modelo de score, prioridad y siguiente acción.
+- Prueba integrada con `cargo test`.
+- CLI ejecutable para revisar una clasificación de ejemplo.
+- Sin dependencias externas.
 
 ## Uso
 
 ```bash
-mvn compile exec:java
+cargo test
+cargo run
 ```
 
 ## Stack
 
-Java 17 y Maven.
+Rust 2021 y Cargo.
 
 > El modelo es demostrativo. En producción debe calibrarse con históricos de CRM, conversión y valor por cliente.
