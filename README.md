@@ -1,19 +1,26 @@
 # LeadScoringStudio
 
-Demo de scoring transparente para priorizar oportunidades comerciales.
+Motor Java para priorizar oportunidades comerciales con reglas explícitas.
 
-## Qué hace
+## Problema
 
-- Puntúa tamaño de empresa, interacción, presupuesto y urgencia.
-- Clasifica leads como prioridad alta, media o baja.
-- Sugiere una siguiente acción comercial para cada nivel.
+Ventas necesita decidir qué leads atender primero sin depender de intuiciones inconsistentes.
+
+## Implementación
+
+- `LeadScore`: modelo de score y prioridad.
+- Reglas visibles para ajuste, interacción, presupuesto y urgencia.
+- Siguiente acción sugerida para cada banda.
+- `index.html`: demo visual del flujo.
 
 ## Uso
 
-Abre [index.html](./index.html), selecciona las características del lead y pulsa **Calcular prioridad**.
+```bash
+mvn compile exec:java
+```
 
-## Tecnologías
+## Stack
 
-HTML, CSS y JavaScript vanilla.
+Java 17 y Maven.
 
-> El modelo es demostrativo. En producción debe calibrarse con históricos del CRM y resultados comerciales reales.
+> El modelo es demostrativo. En producción debe calibrarse con históricos de CRM, conversión y valor por cliente.
