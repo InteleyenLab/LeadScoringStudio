@@ -1,0 +1,9 @@
+[package]
+name = "lead-scoring-studio"
+version = "1.0.0"
+edition = "2021"
+description = "Transparent lead scoring engine for sales teams"
+
+[[bin]]
+name = "lead-score"
+path = "src/main.rs"
